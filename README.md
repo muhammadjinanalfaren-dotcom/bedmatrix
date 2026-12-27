@@ -4,6 +4,8 @@
 
 BedMatrix is a browser-based field guide and layout checker for raised beds and balcony planters. It brings companion-planting relationships, canopy shade, and root-depth considerations into one visual workspace.
 
+**Live app:** [Open BedMatrix](https://muhammadjinanalfaren-dotcom.github.io/bedmatrix/).
+
 The checker uses explicit, inspectable rules drawn from published university and cooperative-extension resources. It is designed to make planting trade-offs easier to see—not to replace local growing guidance or claim that companion planting guarantees pest protection.
 
 ## What it does
@@ -24,6 +26,13 @@ The checker uses explicit, inspectable rules drawn from published university and
 5. Open the pairing ledger to inspect the rule and its evidence before making a decision.
 
 Treat the result as a planning aid. Check the mature spacing and growing requirements for your variety and region before planting.
+
+## Project documentation
+
+- [Architecture](docs/architecture.md) — application structure, rendering flow, and browser dependencies.
+- [Methodology](docs/methodology.md) — how the planting checks should be interpreted and where the model stops.
+- [Testing checklist](docs/testing.md) — practical checks for desktop, mobile, 2D, and 3D behavior.
+- [Contributing](CONTRIBUTING.md) — scope and standards for changes.
 
 ## Evidence and references
 
