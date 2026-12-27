@@ -59,7 +59,7 @@ Use local extension advice and crop-specific growing instructions for final plan
 
 ## Run locally
 
-The project is a static browser app. Once the application file is present in the repository, open `index.html` in a modern browser. No package installation or build command is required for the standalone version.
+The project is a static browser app. Open `index.html` in a modern browser, or visit the [live GitHub Pages site](https://muhammadjinanalfaren-dotcom.github.io/bedmatrix/). No package installation or build command is required for the standalone version. The 3D view loads Three.js modules from a CDN, so an internet connection is required for 3D mode; the 2D planner is the fallback if 3D initialization fails.
 
 ## Project status
 
